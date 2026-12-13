@@ -1,0 +1,4 @@
+passa	passa	bash run.sh
+falha	falha	bash run.sh
+lento	lento	bash run.sh	1
+sem-suite	passa	-

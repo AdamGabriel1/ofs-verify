@@ -1,0 +1,29 @@
+# projeto	diretorio	comando	[timeout_s]   ("-" = sem suite declarada)
+ofsweb	ofsweb	bash tests/run.sh	1500
+ofsbench	ofsbench	node ofsbench.teste.js
+ofsdap	ofsdap	node ofsdap.teste.js
+ofsplay	ofsplay	node servidor.teste.js
+ofsplay	ofsplay	node --test tests/
+ofs-logging	ofs-logging	bash tests/run.sh
+ofs-libs	ofs-libs	bash tests/run_all.sh	1500
+ofs-libs	ofs-libs	python3 -m pytest -q tools/
+ofs-rosetta-solutions	ofs-rosetta-solutions	-
+lumina-lex-vm	lumina-lex-vm	bash tests/run.sh
+lumina-lex-vm	lumina-lex-vm	bash tests/run_vm.sh
+ofs-language	ofs-language	npm test
+ofs-language	ofs-language	node --test lsp/test
+py2ofs	py2ofs	python3 -m unittest discover -s tests -v
+ofs-workbench	ofs-workbench	bash tests/run.sh
+ofs-upstream	ofs-upstream/Obsidian-Fault-Script	bash tests/golden/run.sh
+ofs-upstream	ofs-upstream/Obsidian-Fault-Script	bash -c 'd=$(mktemp -d) && clang -Wno-override-module -O2 -c ofs/dist/magma.ll -o $d/magma.o && clang -Wno-override-module -Wl,--allow-multiple-definition -no-pie -rdynamic -O2 ofs/dist/ofscc.ll $d/magma.o -lm -o $d/ofscc && OFSCC_BIN=$d/ofscc MAGMA_O=$d/magma.o bash tests/parity/run.sh'	1500
+ofs-upstream	ofs-upstream/Obsidian-Fault-Script	bash tests/render/run.sh
+lapida	lapida-0.1.0-codigo-fonte/lapida	cargo test
+lapida-melhorias	lapida-melhorias	-
+Lumina	Lumina	-
+ofs-ai-kit	ofs-ai-kit	-
+ofs-ide-bundle	ofs-ide-bundle	-
+ofsplay-wasm	ofsplay-wasm	-
+ofs-proptest-shrink	ofs-proptest-shrink	bash tests/run.sh
+ofs-release-check	ofs-release-check	python3 -m pytest -q tests/
+ofs-sandbox	ofs-sandbox	node --test test/
+lumina-parser	lumina-parser	bash tests/run.sh
